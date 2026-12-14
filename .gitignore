@@ -1,0 +1,23 @@
+# OpenFOAM: ignoriraj izračunane časovne korake (obdrži začetni 0/)
+[1-9]*
+0.[0-9]*
+
+# OpenFOAM: ignoriraj generirano mrežo in paralelne procesorske mape
+constant/polyMesh/
+processor*/
+
+# OpenFOAM: ignoriraj rezultate, dnevnike in začasne datoteke
+postProcessing/
+log.*
+*.foam
+VTK/
+
+# Python: ignoriraj začasne datoteke in virtualna okolja
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistemske datoteke (Windows / macOS)
+Thumbs.db
+.DS_Store
