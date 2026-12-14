@@ -21,3 +21,12 @@ venv/
 # Sistemske datoteke (Windows / macOS)
 Thumbs.db
 .DS_Store
+
+# EOF-Library / Elmer izhodni dnevniki in testne datoteke
+*.out
+TEST.PASSED*
+
+# OpenFOAM prevajalske datoteke (wmake)
+Make/linux64*/
+*.o
+*.dep
