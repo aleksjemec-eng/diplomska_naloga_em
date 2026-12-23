@@ -1,14 +1,15 @@
 # OpenFOAM: ignoriraj izračunane časovne korake (obdrži začetni 0/)
-[1-9]*
-0.[0-9]*
+[1-9]*/
+0.[0-9]*/
 
 # OpenFOAM: ignoriraj generirano mrežo in paralelne procesorske mape
-constant/polyMesh/
+**/constant/polyMesh/
 processor*/
 
 # OpenFOAM: ignoriraj rezultate, dnevnike in začasne datoteke
 postProcessing/
 log.*
+!log.run
 *.foam
 VTK/
 
@@ -22,11 +23,15 @@ venv/
 Thumbs.db
 .DS_Store
 
-# EOF-Library / Elmer izhodni dnevniki in testne datoteke
+# EOF-Library / Elmer izhodni dnevniki, mrežne particije in začasne datoteke
 *.out
+*.vtu
+*.pvtu
+*.tmp
 TEST.PASSED*
+**/meshElmer/partitioning.*/
 
 # OpenFOAM prevajalske datoteke (wmake)
-Make/linux64*/
+**/Make/linux64*/
 *.o
 *.dep

@@ -1,0 +1,33 @@
+Tema diplomske naloge je simulacija Elektromagntenga mešanja taline aluminija v enostavnem cilindru. Pogoji, ki se bodo upoštevali pri simulaciji:
+
+
+Opis primera:
+
+- simulirati se bo moralo EM mešanje v cilindru
+- v cilindru je talina aluminija
+- Okoli cilindra je tuljava skozi katero teče izmenični tok
+- Frekvenca mora biti dovolj nizka, da inducirano magnetno polje penetrira čez celo talion
+- Dimenzije cilindra so fi 110mm x 600mm
+- cylinder naj bo jeklen z zunanjim premerom 200mm
+- Mold (cylinder) naj ima fiksno temperature
+
+- Treba upoštevat heat transfer med med talion in moldom, k=1000W/m^2K
+- upoštevan mora biti tudi solidifaction, ampak še vseeno kot enofazni problem. Trdnina naj se pojavi kot povišanje viskoznosti (poenastavitev)
+- gostota mora biti odvisna od Temperature
+- upoštevan in analiziran mora biti enthalpy formulation
+
+
+- Uporabna naj bi bila EOF knjižnica, tam naj bi bilo veliko uporabnih solverjev
+- EOF naj se uporablja v kombinaciji z openFoamom, če je to potrebno
+- Naredil sem že tutorial case za 2Dlevitation (ne vem če je to relavantno)
+- Problem obravnavamo kok aksno simetričen 2D problem
+
+Dela naj se po manjših korakih, na primeru naj se gradi postopoma:
+
+- začne naj se z relavantnim tutorial caseom za EM mešanje
+- nato naj se ustvari željena geometrija in simulacija kot tutorial samo v drugi geometriji
+- v geometriji naj bo za začetek samo nekaj prevodnega
+- nato se na to postopno dodaja dokler ne pridemo do željene simulacije
+
+
+Pomagaj si z EOF library dokumentacijo, OpenFoam dokumentacijo, članki ki temeljijo na podobnih primerih, poišči če je kje dokumentirana izvedba take simulacije

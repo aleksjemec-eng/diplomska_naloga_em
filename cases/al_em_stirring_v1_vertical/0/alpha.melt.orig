@@ -1,0 +1,21 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    location    "0";
+    object      alpha.melt;
+}
+
+dimensions      [0 0 0 0 0 0 0];
+internalField   uniform 0;
+
+boundaryField
+{
+    left     { type wedge; }
+    right    { type wedge; }
+    axis     { type empty; }
+    bottom   { type zeroGradient; }
+    top      { type zeroGradient; }
+    sideWall { type zeroGradient; }
+}
